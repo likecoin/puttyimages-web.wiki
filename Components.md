@@ -17,7 +17,9 @@ Submitting record onto Like.co on after the object is on IPFS, Like.co will send
 Directly work with like.co for Super Like, see Super Like Flow
 
 ### DB
+
 - RDBMS, postgreSQL
+- Storing images meta that is not on LikeChain as IPLD, for example, tag, keywords, scenery, etc. 
 - Storing the IPLD image in relation manner for easy display
 - Only store minimal user data in favor of privacy. Fetch user data from like.co API when the performance is acceptable.
 - Data on Ethereum/LikeChain is always overriding when there is conflict
@@ -30,5 +32,6 @@ Directly work with like.co for Super Like, see Super Like Flow
 - Pinning the puttysimages content according to DB records
 
 ### Widget
+
 - Standalone embed code for user to include puttyimage with Like button.
 - Whole SuperLike flow will complete in JS client side and interact with Like.co API and/or MetaMask, no interaction with puttyimage during the SuperLike flow.

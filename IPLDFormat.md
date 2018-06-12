@@ -37,7 +37,9 @@ address: `zdpuAsfvd8y7BBj5QgpKCSy4Edm36pqNMDMozH7Dve7owNEQR`
 
 ### Media
 
-Represent a media that ia likable by user
+Represent a media that is likable by user
+
+The data will be minimal for like. For vendor/provider specific info, like tags in puttyimages, category in Blogchain, those info not related to Like action will not store and signed on LikeChain.
 
 address: `zdpuB32GQjUrmPbWmjPzEj3biUBg6ESaE95svrM6pozyaZ5Bo`
 
