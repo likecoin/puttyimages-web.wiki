@@ -59,3 +59,18 @@ address: `zdpuB32GQjUrmPbWmjPzEj3biUBg6ESaE95svrM6pozyaZ5Bo`
     "uploadDate": "2017-09-07T17:08:38Z"
 }
 ```
+
+# Phase 1 IPLD object
+```
+{
+    "creator": ["chungwu"],
+    "dateCreated": "2018-06-12T09:11:29.952Z",
+    "description": "Just some testing 2",
+    "license": "https://creativecommons.org/share-your-work/public-domain/cc0/",
+    "likeFingerprint": "1337133713371337133713371337133713371337133713371337133713371337",
+    "likeFootprint": [],
+    "likePreviousVersion": null,
+    "type": "imageObject",
+    "uploadDate": "2018-06-12T09:12:45.544Z"
+}
+```
