@@ -70,7 +70,7 @@ address: `zdpuB32GQjUrmPbWmjPzEj3biUBg6ESaE95svrM6pozyaZ5Bo`
     "likeFingerprint": "1337133713371337133713371337133713371337133713371337133713371337",
     "likeFootprint": [],
     "likePreviousVersion": null,
-    "type": "imageObject",
+    "type": "ImageObject",
     "uploadDate": "2018-06-12T09:12:45.544Z"
 }
 ```
