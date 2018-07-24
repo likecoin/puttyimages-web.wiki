@@ -69,6 +69,7 @@ address: `zdpuB32GQjUrmPbWmjPzEj3biUBg6ESaE95svrM6pozyaZ5Bo`
     "likeEscrow": "likecoin-reclaim",
     "likeFingerprint": "1337133713371337133713371337133713371337133713371337133713371337",
     "likeFootprint": [],
+    "likeIpldVersion": "0.1",
     "likeOwner": ["chungwu"],
     "likePreviousVersion": null,
     "type": "ImageObject",
